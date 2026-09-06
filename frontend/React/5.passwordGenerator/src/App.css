@@ -1,0 +1,39 @@
+h1{
+  text-align: center;
+  font-size: 50px;
+}
+.cin{
+  width: 600px;
+  height: 200px;
+  height: 50px;
+  border-radius: 5px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+.container{
+  position: relative;
+  left: 27%;
+  margin-top: 50px;
+  border: 1px solid black;
+  width: 800px;
+  height: 100px;
+  padding: 20px;
+}
+button{
+  width: 100px;
+  height: 50px;
+  border-radius: 5px;
+  margin-left: 20px;
+  background-color: black;
+  color: white;
+}
+.lowerCont{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: 40px;
+  margin-top: 20px;
+}
+label{
+  font-size: 30px;
+}
