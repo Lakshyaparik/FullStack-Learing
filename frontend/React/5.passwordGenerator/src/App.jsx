@@ -1,10 +1,12 @@
 import './App.css'
-import { useCallback, useState ,useEffect } from 'react'
+import { useCallback, useState ,useEffect ,useRef} from 'react'
 function App() {
   const [password, setPassword] = useState('')
   const [length, setLength] = useState(8)
   const [includeNumbers, setIncludeNumbers] = useState(false)
   const [includeCharacters, setIncludeCharacters] = useState(false)
+  //useRef hook
+  const passwordRef =useRef(null)
 
  
   //in useCallback hook we can use the function and it will not be recreated on every render, it will only be recreated when the dependencies change. This is useful for performance optimization, especially when passing functions as props to child components.
@@ -33,12 +35,18 @@ function App() {
     generatePassword()
   },[length, includeNumbers, includeCharacters])
 
+  const copyToClipboard = ()=>{
+    passwordRef.current.select()
+    window.navigator.clipboard.writeText(password)
+  }
+
   return (
     <>
     <h1>Password Generator</h1>
     <div className="container">
-      <input type="text" className='cin' value={password}/>
-      <button>Copy</button>
+      <input type="text" className='cin' value={password} ref={passwordRef}/>
+      <button className='copyBtn' onClick={()=>copyToClipboard()}
+      >Copy</button>
       <br />
       <div className="lowerCont">
       <label>

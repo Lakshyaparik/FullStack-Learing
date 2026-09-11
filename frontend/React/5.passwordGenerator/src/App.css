@@ -40,3 +40,21 @@ button{
 label{
   font-size: 30px;
 }
+.copyBtn {
+  position: absolute;
+  top:25px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover */
+.copyBtn:hover {
+  background: #555;
+  transform: translateY(-2px);
+}
+
+/* Click / Press */
+.copyBtn:active {
+  transform: scale(0.95);
+  background: #222;
+}
