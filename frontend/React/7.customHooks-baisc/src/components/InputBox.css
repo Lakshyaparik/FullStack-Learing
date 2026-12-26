@@ -1,0 +1,18 @@
+.inputBox{
+  margin: 20px
+}
+label{
+  margin-right: 20px;
+  font-size: larger;
+}
+.inputCont{
+  width: 300px;
+  height: 30px;
+  padding: 10px;
+  font-size: larger;
+}
+.currList{
+  margin-left: 10px;
+  width: 50px;
+  height: 30px;
+}
